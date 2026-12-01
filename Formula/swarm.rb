@@ -1,8 +1,8 @@
 class Swarm < Formula
   desc "Message bus and pane control for a tree of agent CLIs"
   homepage "https://github.com/PriyanshuUpadhyay/swarm"
-  url "https://github.com/PriyanshuUpadhyay/swarm/releases/download/v0.0.72/swarm-0.0.72-macos-arm64.tar.gz"
-  sha256 "b255424870338bc6b9db020268c7f95173e359b40431c9b6576bd3b00d76d935"
+  url "https://github.com/PriyanshuUpadhyay/swarm/releases/download/v0.0.73/swarm-0.0.73-macos-arm64.tar.gz"
+  sha256 "bd2acc010d46a1bd1dfb368f92b24f38fd1533a91e62ad7e2bc828d4b0ad67ee"
   license "MIT"
 
   depends_on arch: :arm64
